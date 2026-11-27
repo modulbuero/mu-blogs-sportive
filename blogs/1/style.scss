@@ -1,3 +1,40 @@
+/*Störer*/
+.stoerer{
+    align-items: stretch;
+    width: 340px;
+    max-height: 215px;
+    right: 0px;
+    background: var(--wp--preset--color--tertiary);
+    border-radius: 0;
+
+    > div:first-child {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        background: var(--wp--preset--color--quaternary);
+        padding: 16px 10px;
+        margin: 0px !important;
+    }
+
+    > :last-child {
+        position: relative;
+        padding: 20px 20px 24px;
+        flex: 1 1 0%;
+        p{
+            text-align: left;
+            margin-bottom: 10px !important;
+        }
+    }
+
+    .mbgi-block-bootstrap-icon{
+        top: -50px;
+        right: -30px;
+    }
+}
+
 /*Vörderferein Niedersachsen*/
 .page-id-1008{
     --wp--preset--color--contrast: #000000;
@@ -248,11 +285,23 @@
 
 @media screen and (max-width: 1420px){
     main .wp-block-group.alignfull:not(.swiper-slide):not(.mbfse-hero){
-padding-right: var(--wp--style--root--padding-right);
- padding-left: var(--wp--style--root--padding-left);
-}
+        padding-right: var(--wp--style--root--padding-right);
+        padding-left: var(--wp--style--root--padding-left);
+    }
 }
 
 .short-width {
     max-width: var(--satzspiegel);
+}
+
+@media screen and (max-width: 834px) {
+    .wp-site-blocks main .wp-block-post-content{
+        .cover-slider.mbfse-hero{
+            padding-top: 0px;
+            margin-top: calc((60px + var(--mbfse--margin-bottom-block)) * -1);
+            @media screen and (max-width: 601px) {
+                margin-top: calc((-60px + var(--mbfse--margin-bottom-block)) * -1);
+            }
+        }
+    }
 }

@@ -1,4 +1,38 @@
 @charset "UTF-8";
+/*Störer*/
+.stoerer {
+  align-items: stretch;
+  width: 340px;
+  max-height: 215px;
+  right: 0px;
+  background: var(--wp--preset--color--tertiary);
+  border-radius: 0;
+}
+.stoerer > div:first-child {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--wp--preset--color--quaternary);
+  padding: 16px 10px;
+  margin: 0px !important;
+}
+.stoerer > :last-child {
+  position: relative;
+  padding: 20px 20px 24px;
+  flex: 1 1 0%;
+}
+.stoerer > :last-child p {
+  text-align: left;
+  margin-bottom: 10px !important;
+}
+.stoerer .mbgi-block-bootstrap-icon {
+  top: -50px;
+  right: -30px;
+}
+
 /*Vörderferein Niedersachsen*/
 .page-id-1008 {
   --wp--preset--color--contrast: #000000;
@@ -219,4 +253,16 @@
 }
 .short-width {
   max-width: var(--satzspiegel);
+}
+
+@media screen and (max-width: 834px) {
+  .wp-site-blocks main .wp-block-post-content .cover-slider.mbfse-hero {
+    padding-top: 0px;
+    margin-top: calc((60px + var(--mbfse--margin-bottom-block)) * -1);
+  }
+}
+@media screen and (max-width: 834px) and (max-width: 601px) {
+  .wp-site-blocks main .wp-block-post-content .cover-slider.mbfse-hero {
+    margin-top: calc((-60px + var(--mbfse--margin-bottom-block)) * -1);
+  }
 }/*# sourceMappingURL=style.css.map */
