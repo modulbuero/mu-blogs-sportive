@@ -10,15 +10,25 @@ body{
     --headline-4: calc(var(--wp--preset--font-size--large) - 18px);
     --wp--preset--font-size--medium:18px;
     --wp--preset--font-size--small:14px;
-    
+    --colorLoopTitle:#000;
+
     &.home{
         --headline-2:var(--wp--preset--font-size--xx-large);
     }
     
-    h1,h2,h3,h4,h5,h6{
+    .has-karantina-font-family,
+    h1,h2{
         text-transform: uppercase;
+        letter-spacing: 2px;
+        line-height: 100%;
+    }
+    h3,h4,h5,h6{
+        font-weight: 600;
+        text-transform: normal;
+        font-family: var(--fontFamily);
     }
 
+    
     //Color
     --colorMenuItem:#000;
     --colorButtonText:#000;
@@ -143,6 +153,35 @@ main .post-content{
         color:#fff
     }
 
+    //Video
+    .wp-block-cover.alignfull.mbfse-hero{
+        position: relative;
+        aspect-ratio: 16 / 9;
+        height: auto;
+        min-height:auto;
+        .wp-block-cover__inner-container{
+            border: none;
+            bottom: 0;
+            box-shadow: none;
+            height: 100%;
+            left: 0;
+            margin: 0;
+            max-height: none;
+            max-width: none;
+            -o-object-fit: cover;
+            object-fit: cover;
+            outline: none;
+            padding: 0;
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 100%;
+            figure{
+                max-width: 100% !important;
+            }
+        }
+    }
+    
     //Liste
     .wp-block-list{
         ol, li{
@@ -154,7 +193,15 @@ main .post-content{
     .mbgi-block-post-loop{
         .loop-wrapper{
             background-color: #fff;
-            @include loopItem
+            @include loopItem;
+
+            .thumb-wrap{
+                border: 5px solid #fff;
+            }
+
+            .loop-more{
+                margin-top: auto;
+            }
         }
     }
 
@@ -186,6 +233,10 @@ main .post-content{
             border:1px solid var(--colorButtonText);
             text-transform: none;
             font-size: var(--wp--preset--font-size--medium);
+            &:hover{
+                background: var(--colorButtonText);
+                color:#000
+            }
         }
     }
 
@@ -213,6 +264,7 @@ main .post-content{
 }
 
 /*Blogarchive*/
+.archive,
 .blog{
     .loop-wrapper{
         @include loopItem;
@@ -241,6 +293,7 @@ main .post-content{
             font-size: var(--wp--preset--font-size--small);
             font-weight: 300;
             line-height: 1.5;
+            letter-spacing: normal;
         }
         strong{
             font-weight: 600;
@@ -277,14 +330,21 @@ main .post-content{
 
         //Trenner
         .wp-block-separator{
-            color: #ffffff82;
+            color: #ffffff38;
             border-top: 1px solid;
+            margin-left: -50vw !important;
+            max-width: calc(100vw - 8px) !important;
         }
 
         //Copyright
         .satzspiegel.wp-block-paragraph{
             padding-top:var(--inner-padding);
             padding-bottom:var(--inner-padding);
+        }
+
+        //Sponsor-Landesverband
+        .landes-sportverbund-wrap{
+
         }
     }
 
@@ -353,4 +413,102 @@ main .post-content{
             }
         }
     }    
+}
+
+/* ******************
+    Mobile
+*/
+@media (max-width: 1112px){
+    body{
+        //Font
+        --wp--preset--font-size--xx-large: 100px;
+        --wp--preset--font-size--x-large: 60px;
+        --wp--preset--font-size--large:40px;
+    }
+    header{
+        .header-sidebar-wrap.hamburger-off {
+            height: 60px;
+            justify-content: flex-end;
+            
+            .menu-hauptmenue-container .menu .zumshop{
+                position: relative;
+                right: auto;
+            }
+        }
+    }
+    
+}
+
+@media (max-width: 864px){
+    .scrolled header .header-sidebar-wrap.hamburger-off #header-logo img{
+        max-width: 60px;
+    }
+     header{
+        .header-sidebar-wrap.hamburger-off {
+            #header-logo img{
+                max-width: 80px;
+            }
+        }
+    }
+    main .post-content {
+        .wp-block-cover.alignfull.mbfse-hero .wp-block-cover__inner-container figure {
+            padding:0;
+            margin:0;
+        }
+        .vereinsleben{
+            .wp-block-media-text__media{
+                aspect-ratio: 1;
+            }
+            .wp-block-spacer{
+                display:none
+            }
+        }
+    }
+}
+
+@media (max-width: 768px){
+    main{
+        article{
+            p{
+                img{
+                    max-width: 100%;
+                }
+            }
+            .publish-date{
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+@media (max-width: 601px){
+    body{
+        //Font
+        --wp--preset--font-size--xx-large: 60px;
+        --wp--preset--font-size--x-large: 40px;
+        --wp--preset--font-size--large:32px;
+        --headline-3:20px;
+        --headline-4:18px;
+        --abstandUntenContainer:60px;
+        --abstandUntenParagraph:20px;
+        --paragraph: 16px;
+    }
+    header .header-sidebar-wrap.hamburger-off {
+        height: 48px;
+    }
+    footer{
+        .alignfull.has-tertiary-background-color{
+            --scrollbarWidth: 0px !important;
+        }
+        
+        .satzspiegel.landes-sportverbund-wrap{
+            padding:0 !important;
+            .bild-wrapper{
+                display: flex;
+                figure{
+                    margin-left: 0;
+                }
+            }
+        }
+    }
 }
