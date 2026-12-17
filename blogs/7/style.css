@@ -500,6 +500,21 @@ body.mb-transp-header .post-content > h1:first-child {
   min-width: 270px;
 }
 
+/*2 Instagram */
+#sb_instagram .sbi_item {
+  aspect-ratio: 4/5;
+}
+#sb_instagram .sbi_item .sbi_photo_wrap {
+  height: 100% !important;
+}
+#sb_instagram .sbi_item .sbi_photo_wrap .sbi_photo,
+#sb_instagram .sbi_item .sbi_photo_wrap img {
+  height: 100% !important;
+}
+#sb_instagram .sbi_lightbox_carousel_icon {
+  position: absolute !important;
+}
+
 /*Formular*/
 article .post-content .nf-field .date-wrap .nf-field-label,
 article .post-content .nf-field .list-select-wrap .nf-field-label {
