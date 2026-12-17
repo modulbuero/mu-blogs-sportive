@@ -1,4 +1,22 @@
 @charset "UTF-8";
+p strong, a strong {
+  font-weight: 800;
+}
+
+.drei-pakete-wrapper {
+  --mbfse--margin-bottom-inline:30px;
+}
+.drei-pakete-wrapper h3 {
+  margin-bottom: 10px !important;
+}
+
+.mbgi-block.mbgi-block-ytubepopup .ytubepopup-wrap:before {
+  border-left: 20px solid #000000;
+}
+.mbgi-block.mbgi-block-ytubepopup .ytubepopup-wrap:after {
+  background-color: rgb(255, 255, 255);
+}
+
 /*Störer*/
 .stoerer {
   align-items: stretch;
@@ -245,6 +263,231 @@
   max-width: 400px;
 }
 
+/*siegen-wittgenstein*/
+body.siegen-wittgenstein {
+  --mbfse--margin-bottom-inline:50px;
+}
+body.siegen-wittgenstein header .parts-header nav {
+  display: none;
+}
+body.siegen-wittgenstein .wp-site-blocks > main {
+  margin-block-start: calc(var(--mbfse-header-height));
+  margin-top: calc(var(--mbfse-header-height));
+}
+body.siegen-wittgenstein .wp-site-blocks > main h1, body.siegen-wittgenstein .wp-site-blocks > main h2 {
+  font-size: 75px;
+  max-width: 1170px;
+  font-weight: 900;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .wp-element-button {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image a {
+  align-items: center;
+  justify-content: center;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image a:before, body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image a:after {
+  content: "";
+  opacity: 0;
+  position: absolute;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image a:before {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(189, 212, 242, 0.6235294118);
+}
+body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image a:after {
+  width: 38px;
+  height: 38px;
+  background-image: url(https://das-sportive-internet.de/wp-content/uploads/2026/12/DSI-Icon-Externer-Link.svg);
+}
+body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image a:hover:before, body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image a:hover:after {
+  opacity: 1;
+}
+@media screen and (max-width: 1600px) {
+  body.siegen-wittgenstein .wp-site-blocks > main .wp-block-columns:not(.alignfull) {
+    padding-right: var(--wp--style--root--padding-right);
+    padding-left: var(--wp--style--root--padding-left);
+  }
+}
+body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders {
+  padding: 70px;
+  box-shadow: 10px 10px 40px rgba(30, 21, 34, 0.1);
+}
+body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders > * {
+  padding: 0;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders .swiper {
+  margin-top: 0;
+  box-shadow: none;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders .swiper .swiper-wrapper {
+  --mbfse--margin-bottom-inline:20px;
+  margin-bottom: 60px;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders .swiper .swiper-wrapper .so-me-paket {
+  padding: 0 !important;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders .swiper .swiper-button-prev,
+body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders .swiper .swiper-button-next {
+  display: none;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders .swiper .swiper-pagination {
+  display: block;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image:before {
+  display: none;
+}
+body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery .wp-block-image .wp-element-caption {
+  position: relative;
+  background: none;
+  color: #000;
+  text-shadow: none;
+  text-align: left;
+  padding-left: 0 !important;
+}
+@media screen and (max-width: 1280px) {
+  body.siegen-wittgenstein .wp-site-blocks > main h1, body.siegen-wittgenstein .wp-site-blocks > main h2 {
+    font-size: 55px;
+  }
+}
+@media screen and (max-width: 1024px) {
+  body.siegen-wittgenstein .wp-site-blocks > main h2 {
+    font-size: 45px !important;
+  }
+}
+@media screen and (max-width: 900px) {
+  body.siegen-wittgenstein .wp-site-blocks > main .angebote-wrap.so-me-wrapper .wp-block-column:last-child {
+    top: -50px;
+  }
+}
+@media screen and (max-width: 834px) {
+  body.siegen-wittgenstein .wp-site-blocks > main .wp-block-post-content {
+    margin-top: 0 !important;
+    margin-block-start: 0 !important;
+  }
+}
+@media screen and (max-width: 768px) {
+  body.siegen-wittgenstein .wp-site-blocks > main .angebote-wrap.so-me-wrapper .wp-block-column:last-child {
+    top: -20px;
+  }
+  body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders {
+    padding: 40px !important;
+  }
+}
+@media screen and (max-width: 601px) {
+  body.siegen-wittgenstein .wp-site-blocks > main h1 {
+    font-size: 40px !important;
+    margin-bottom: 20px;
+  }
+  body.siegen-wittgenstein .wp-site-blocks > main h2 {
+    font-size: 35px !important;
+  }
+  body.siegen-wittgenstein .wp-site-blocks > main .was-machen-wir-anders {
+    padding: 20px !important;
+  }
+  body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery {
+    gap: 40px;
+    flex-direction: column;
+  }
+  body.siegen-wittgenstein .wp-site-blocks > main .wp-block-gallery figure.wp-block-image {
+    width: 100% !important;
+  }
+}
+@media screen and (max-width: 414px) {
+  body.siegen-wittgenstein .wp-site-blocks > main h2 {
+    font-size: 28px !important;
+  }
+  body.siegen-wittgenstein .wp-site-blocks > main .zwei-pakete {
+    padding: 0 !important;
+  }
+}
+body.siegen-wittgenstein .warning {
+  position: absolute !important;
+  top: 0;
+  right: 0;
+}
+@media screen and (max-width: 601px) {
+  body.siegen-wittgenstein .warning {
+    max-width: 50px !important;
+  }
+}
+
+.bild-text-ankerliste {
+  min-height: calc(100vh - var(--mbfse-header-height));
+  gap: 0 !important;
+}
+.bild-text-ankerliste .wp-block-image {
+  height: 100%;
+  max-width: 100% !important;
+}
+.bild-text-ankerliste .wp-block-image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.bild-text-ankerliste .wp-block-group {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.bild-text-ankerliste .wp-block-group .wp-block-buttons {
+  gap: 0;
+  width: 100%;
+}
+.bild-text-ankerliste .wp-block-group .wp-block-buttons > .wp-block-button {
+  width: 100%;
+}
+.bild-text-ankerliste .wp-block-group .wp-block-buttons > .wp-block-button:not(:last-child) {
+  border-bottom: 0.5px solid #172940;
+}
+.bild-text-ankerliste .wp-block-group .wp-block-buttons > .wp-block-button .wp-element-button {
+  text-align: left;
+  background-color: transparent;
+  color: var(--wp--preset--color--contrast);
+  padding: 20px 5px;
+  letter-spacing: 0;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+.bild-text-ankerliste .wp-block-group .wp-block-buttons > .wp-block-button .wp-element-button:after {
+  content: "\f124";
+  font-family: "bootstrap-icons";
+  position: absolute;
+  right: 0;
+  font-size: 25px;
+  line-height: 1;
+  transition: all 0.3s ease;
+}
+.bild-text-ankerliste .wp-block-group .wp-block-buttons > .wp-block-button .wp-element-button:hover {
+  letter-spacing: 0.5px;
+}
+.bild-text-ankerliste .wp-block-group .wp-block-buttons > .wp-block-button .wp-element-button:hover:after {
+  transform: translateY(5px);
+}
+@media screen and (max-width: 768px) {
+  .bild-text-ankerliste {
+    margin-bottom: 80px !important;
+  }
+}
+@media screen and (max-width: 601px) {
+  .bild-text-ankerliste > .wp-block-column {
+    padding: 0 !important;
+  }
+  .bild-text-ankerliste > .wp-block-column .wp-block-group {
+    padding-left: var(--wp--style--root--padding-left) !important;
+    padding-right: var(--wp--style--root--padding-left) !important;
+  }
+}
+
 @media screen and (max-width: 1420px) {
   main .wp-block-group.alignfull:not(.swiper-slide):not(.mbfse-hero) {
     padding-right: var(--wp--style--root--padding-right);
@@ -252,7 +495,7 @@
   }
 }
 .short-width {
-  max-width: var(--satzspiegel);
+  max-width: var(--satzspiegel) !important;
 }
 
 @media screen and (max-width: 834px) {
@@ -264,5 +507,11 @@
 @media screen and (max-width: 834px) and (max-width: 601px) {
   .wp-site-blocks main .wp-block-post-content .cover-slider.mbfse-hero {
     margin-top: calc((-60px + var(--mbfse--margin-bottom-block)) * -1);
+  }
+}
+@media screen and (max-width: 601px) {
+  .zwei-pakete {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 }/*# sourceMappingURL=style.css.map */

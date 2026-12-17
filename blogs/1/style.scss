@@ -1,3 +1,25 @@
+p, a{
+    strong{
+        font-weight: 800;
+    }
+}
+
+.drei-pakete-wrapper{
+    --mbfse--margin-bottom-inline:30px;
+    h3{
+        margin-bottom: 10px !important;
+    }
+}
+
+.mbgi-block.mbgi-block-ytubepopup .ytubepopup-wrap{
+    &:before{
+        border-left: 20px solid #000000;
+    }
+    &:after{
+        background-color: rgb(255 255 255);
+    }
+}
+
 /*Störer*/
 .stoerer{
     align-items: stretch;
@@ -283,6 +305,264 @@
     }
 }
 
+/*siegen-wittgenstein*/
+body.siegen-wittgenstein{
+    --mbfse--margin-bottom-inline:50px;
+
+    header .parts-header nav{
+        display:none;        
+    }
+    
+    .wp-site-blocks > main{
+        margin-block-start: calc(var(--mbfse-header-height));
+        margin-top: calc(var(--mbfse-header-height));
+
+        h1, h2{
+            font-size: 75px;
+            max-width: 1170px;
+            font-weight: 900;
+        }
+
+        .wp-element-button{
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .wp-block-gallery{
+            .wp-block-image{
+                a{
+                    align-items: center;
+                    justify-content: center;
+                    &:before,&:after{
+                        content:"";
+                        opacity: 0;
+                        position: absolute;
+                        z-index:1;
+                        transition: all .3s ease;
+                    }
+
+                    &:before{
+                        top:0;left:0;
+                        width:100%;
+                        height:100%;
+                        background-color: #bdd4f29f;                        
+                    }
+                    &:after{
+                        width:38px;
+                        height:38px;
+                        background-image: url(https://das-sportive-internet.de/wp-content/uploads/2026/12/DSI-Icon-Externer-Link.svg);
+                    }
+                    &:hover{
+                        &:before,&:after{
+                            opacity: 1;
+                        }
+                    }
+                }
+            }
+        }
+
+
+        @media screen and (max-width: 1600px){
+            .wp-block-columns:not(.alignfull){
+                padding-right: var(--wp--style--root--padding-right);
+                padding-left: var(--wp--style--root--padding-left);
+            }
+        }
+        
+        .was-machen-wir-anders{
+            padding: 70px;
+            box-shadow: 10px 10px 40px rgb(30 21 34 / 10%);
+
+            >*{
+                padding:0;
+            }
+            .swiper{
+                margin-top: 0;
+                box-shadow:none;
+                .swiper-wrapper{
+                    --mbfse--margin-bottom-inline:20px;
+                    margin-bottom: 60px;
+                    .so-me-paket{
+                        padding:0 !important; 
+                    }
+                }
+                .swiper-button-prev,
+                .swiper-button-next{
+                    display:none;
+                }
+                .swiper-pagination{
+                    display: block;
+                }
+            }
+        }
+
+        .wp-block-gallery{
+            .wp-block-image{
+                &:before{
+                    display:none;
+                }
+                .wp-element-caption{
+                    position: relative;
+                    background:none;
+                    color: #000;
+                    text-shadow: none;
+                    text-align: left;
+                    padding-left: 0 !important;
+                }
+            }
+        }
+
+        @media screen and (max-width: 1280px){
+            h1, h2{
+                font-size: 55px;
+            }
+        }
+
+        @media screen and (max-width: 1024px){
+            h2{
+                font-size: 45px !important;
+            }
+        }
+
+        @media screen and (max-width: 900px){
+            .angebote-wrap.so-me-wrapper{
+                .wp-block-column:last-child{
+                    top: -50px;
+                }
+            }
+        }
+
+        @media screen and (max-width: 834px){
+            .wp-block-post-content{
+                margin-top: 0 !important;
+                margin-block-start: 0 !important;
+            }
+        }
+
+        @media screen and (max-width: 768px){
+            .angebote-wrap.so-me-wrapper{
+                .wp-block-column:last-child{
+                    top: -20px;
+                }
+            }
+            .was-machen-wir-anders{
+                padding:40px !important;
+            }
+        }
+
+        @media screen and (max-width: 601px){
+            h1{
+                font-size: 40px !important;
+                margin-bottom:20px;
+            }
+            h2{
+                font-size: 35px !important;
+            }
+            .was-machen-wir-anders{
+                padding:20px !important;
+            }
+            .wp-block-gallery{
+                gap:40px;
+                flex-direction: column;
+                figure.wp-block-image{
+                    width:100% !important
+                }
+            }
+        }
+
+        @media screen and (max-width: 414px){
+            h2{
+                font-size: 28px !important;
+            }
+            .zwei-pakete{
+                padding:0 !important;
+            }
+        }
+    }
+
+    .warning{
+        position:absolute !important;
+        top:0;right:0;
+        @media screen and (max-width: 601px){
+            max-width: 50px !important;
+        }
+    }
+}
+
+.bild-text-ankerliste{
+    min-height:calc(100vh - var(--mbfse-header-height));
+    gap:0 !important; 
+
+    //Bild
+    .wp-block-image{
+        height: 100%;
+        max-width: 100% !important;
+        img{
+            width: 100%;
+            height:100%;
+            object-fit: cover;
+        }
+    }
+
+    //Textcontainer
+    .wp-block-group{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        box-sizing: border-box;
+
+        .wp-block-buttons{
+            gap: 0;
+            width: 100%;
+            >.wp-block-button{
+                width: 100%;
+                &:not(:last-child){
+                    border-bottom: 0.5px solid #172940;
+                }
+                .wp-element-button{
+                    text-align: left;
+                    background-color: transparent;
+                    color: var(--wp--preset--color--contrast);
+                    padding:20px 5px;
+                    letter-spacing: 0;
+                    transition: all .3s ease;
+                    text-transform: uppercase;
+                    &:after{
+                        content:"\F124";
+                        font-family: 'bootstrap-icons';
+                        position: absolute;
+                        right:0;
+                        font-size: 25px;
+                        line-height: 1;
+                        transition: all .3s ease;
+                    }
+                    &:hover{
+                        letter-spacing: .5px;
+                        &:after{
+                            transform: translateY(5px);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @media screen and (max-width: 768px){
+        margin-bottom: 80px !important;
+    }
+    @media screen and (max-width: 601px){
+        >.wp-block-column{
+            padding:0 !important;
+            .wp-block-group{
+                padding-left: var(--wp--style--root--padding-left) !important;
+                padding-right: var(--wp--style--root--padding-left) !important;
+            }
+        }
+    }
+}
+
+//Anderes
 @media screen and (max-width: 1420px){
     main .wp-block-group.alignfull:not(.swiper-slide):not(.mbfse-hero){
         padding-right: var(--wp--style--root--padding-right);
@@ -291,7 +571,7 @@
 }
 
 .short-width {
-    max-width: var(--satzspiegel);
+    max-width: var(--satzspiegel) !important;
 }
 
 @media screen and (max-width: 834px) {
@@ -305,3 +585,11 @@
         }
     }
 }
+
+@media screen and (max-width: 601px) {
+    .zwei-pakete{
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+}
+
